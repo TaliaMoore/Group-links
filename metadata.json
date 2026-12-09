@@ -1,0 +1,6 @@
+{
+  "name": "GroupLinks",
+  "description": "Store and deduplicate WhatsApp group invite links, and track whether each group was joined or not.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
